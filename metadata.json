@@ -1,22 +1,18 @@
 {
-    "title": "",
+    "title": "Maths; Ordinary Differential Equations (ODEs)",
     "slug": "",
-    "description": "",
+    "description": "An introduction to Ordinary Differential Equations (ODEs) as a system of equations which can be solved over an independent (often time) dependent variables from a known starting point.",
     "authors": [
-        "",
-        ""
+        "chris-cooling"
     ],
     "tags": [
-        "",
-        ""
+        "maths",
+        "calculus"
     ],
-    "duration": 0,
+    "duration": 4,
     "prerequisites": [
-        "",
-        ""
+        "maths-differentiation"
     ],
     "related": [
-        "",
-        ""
     ]
 }

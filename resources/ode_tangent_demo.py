@@ -91,7 +91,6 @@ draw_gradient_triangle(ax, t2, x2, m2, dt=0.3, color="darkgreen")
 
 ax.scatter([t1, t2], [x1, x2], color=["crimson", "darkgreen"], zorder=5)
 
-ax.set_title(r"Solution to $\frac{dx}{dt}=x$", fontsize=14)
 ax.set_xlabel("t", fontsize=12)
 ax.set_ylabel("x(t)", fontsize=12)
 ax.grid(True, linestyle="--", alpha=0.35)

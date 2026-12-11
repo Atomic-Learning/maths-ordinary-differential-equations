@@ -12,7 +12,8 @@
     "duration": 4,
     "prerequisites": [
         "maths-differentiation",
-        "maths-logarithms"
+        "maths-logarithms",
+        "maths-e"
     ],
     "related": [
     ]

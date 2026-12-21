@@ -1,26 +1,35 @@
-It is possible to represent many different systems as a series of variables which vary over some independent variable (often time). For some of these systems, the rate of change of these variables can be expressed as a function of the variables themselves and the independent variable. Such systems can be described using Ordinary Differential Equations (ODEs).
+It is possible to represent many different systems as one or more variables which vary over some independent variable. For some of these systems, the rate of change of these variables can be expressed as a function of the variables themselves and the independent variable. Such systems can be described using Ordinary Differential Equations (ODEs).
 
-If we know the initial values of the variables at a given point of the independent variable, we can use the ODEs to determine how the variables evolve over time. This process is known as solving the ODEs.
+# Boundary Conditions
+
+Many ODEs require additional information to determine a unique solution. This additional information is provided in the form of boundary conditions, which specify the values of the variables (or some property of the variables, such as their derivative) at certain points of the independent variable.
 
 # Example
 
-In this simple example, we consider a single variable $x$ which we expect to change over time $t$. We can describe the rate of change of $x$ with respect to $t$ using an ODE:
+Consider the set of ODEs:
 
 $$
-\frac{\text{d}x}{\text{d}t} = x
+\frac{\text{d}x}{\text{d}t} &= y \\
+\frac{\text{d}y}{\text{d}t} &= -x
 $$
 
-Without going into details of the solution process, it can be shown that the solution to this ODE is:
+In this system there happen to be two different variables, $x$ and $y$, which evolve over time. Without going into detail about the solution process, the general solution to this system of ODEs is:
 
 $$
-x(t) = x(0) e^{t}
+x(t) = A \cos(t) + B \sin(t) \\
+y(t) = -A \sin(t) + B \cos(t)
 $$
 
-where $x(0)$ is the initial value of $x$ at time $t = 0$. This means if we know the initial value of $x$, we can determine its value at any later time $t$.
+where $A$ and $B$ are constants which are determined by the boundary conditions of the system. One possible solution might occur if we knew that $x(0) = 1$ and $y(0) = 0$, which leads us to $A = 1$ and $B = 0$. This solution is shown in the figure below:
 
-![A graph showing the analytical solution and tangent lines. The tangent lines have associated right-angled triangles that illustrate the relationship between the slope of the tangent and the changes in the variables. The left triangle corresponds to the tangent at $(t,x)=(0,1)$ and has a gradient of 1 and the right triangle corresponds to the tangent at $(t,x)=(\ln(2),2)$ and has a gradient of 2.](resources/ode-tangent-demo.png)
+![A graph showing the solution to the ODEs with $A=1$ and $B=0$. The red dashed line represents the tangent to $x(t)$ at $t=3\pi/2$. The gradient triangle illustrates the slope of the tangent, which is equal to $dx/dt=y=1$](resources/ode-sincos-demo.png)
 
-The figure above plots the solution and visually shows the tangent lines at specific points along the curve. The right-angled triangles illustrate the gradient of the tangent lines, which corresponds to the rate of change of the variable at those points. The left triangle corresponds to the tangent at $(t,x)=(0,1)$ and has a gradient of 1, while the right triangle corresponds to the tangent at $(t,x)=(\ln(2),2)$ and has a gradient of 2.
+In above figure, we can examine that the gradient of the lines at different points in time to check our initial equations are fulfilled. For example, we can examine the point $t = 3\pi/2$:
+
+$$
+\frac{\text{d}y}{\text{d}t} \big|_{t=3\pi/2} &= 0 &= -x(t)\big|_{t=3\pi/2} \\
+\frac{\text{d}x}{\text{d}t} \big|_{t=3\pi/2} &= 1 &= y(t)\big|_{t=3\pi/2}
+$$
 
 # Methods of Solution
 

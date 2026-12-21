@@ -27,8 +27,8 @@ where $A$ and $B$ are constants which are determined by the boundary conditions 
 In above figure, we can examine that the gradient of the lines at different points in time to check our initial equations are fulfilled. For example, we can examine the point $t = 3\pi/2 \approx 4.71$. At this point:
 
 $$
-\frac{\text{d}y}{\text{d}t} &= 0 = -x(t) \\
-\frac{\text{d}x}{\text{d}t} &= 1 = y(t)
+\frac{\text{d}y}{\text{d}t} &= 0 = -x \\
+\frac{\text{d}x}{\text{d}t} &= 1 = y
 $$
 
 This helps to verify that our solution satisfies the original ODEs at this specific point in time.

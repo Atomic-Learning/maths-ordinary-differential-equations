@@ -9,7 +9,7 @@
         "maths",
         "calculus"
     ],
-    "duration": 4,
+    "duration": 5,
     "prerequisites": [
         "maths-differentiation",
         "maths-logarithms",

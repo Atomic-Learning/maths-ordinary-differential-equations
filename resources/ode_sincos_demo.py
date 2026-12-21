@@ -1,5 +1,5 @@
 """
-Plot x(t)=cos(t), y(t)=-sin(t) and the gradient of x at t=3pi/2.
+Plot x(t)=cos(t), y(t)=-sin(t) and their tangents at t=3pi/2.
 Outputs ode-sincos-demo.png in the same directory.
 """
 
@@ -35,10 +35,13 @@ def main() -> None:
 
     t0 = 3 * np.pi / 2
     x0, y0 = np.cos(t0), -np.sin(t0)
+    ax.axvline(t0, color="gray", linestyle="--", linewidth=1.4, zorder=1)
     tangent_t = np.linspace(t0 - 0.4, t0 + 1.15, 100)
     ax.plot(tangent_t, tangent_line(tangent_t, t0, x0, y0), "--", color="crimson", linewidth=2)
+    y_tangent_t = np.linspace(t0 - 0.6, t0 + 0.6, 100)
+    ax.plot(y_tangent_t, tangent_line(y_tangent_t, t0, y0, -x0), "--", color="darkorange", linewidth=2)
     draw_gradient_triangle(ax, t0, x0, y0, "crimson", r"$\Delta x=1$")
-    ax.scatter([t0], [x0], color="crimson", zorder=5)
+    ax.scatter([t0, t0], [x0, y0], color=["crimson", "darkorange"], zorder=5)
 
     ax.set_xlabel(r"$t$")
     ax.set_ylabel(r"$x(t),\ y(t)$")

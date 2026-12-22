@@ -16,8 +16,8 @@ $$
 In this system there happen to be two different variables, $x$ and $y$, which evolve over time. Without going into detail about the solution process, the general solution to this system of ODEs is:
 
 $$
-x(t) = A \cos(t) + B \sin(t) \\
-y(t) = -A \sin(t) + B \cos(t)
+x(t) &= A \cos(t) + B \sin(t) \\
+y(t) &= -A \sin(t) + B \cos(t)
 $$
 
 where $A$ and $B$ are constants which are determined by the boundary conditions of the system. One possible solution might occur if we knew that $x(0) = 1$ and $y(0) = 0$, which leads us to $A = 1$ and $B = 0$. This solution is shown in the figure below:

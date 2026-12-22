@@ -24,11 +24,11 @@ where $A$ and $B$ are constants which are determined by the boundary conditions 
 
 ![A graph showing the solution to the ODEs with $A=1$ and $B=0$. The red dashed line represents the tangent to $x(t)$ at $t=3\pi/2$. The gradient triangle illustrates the slope of the tangent, which is equal to $dx/dt=y=1$](resources/ode-sincos-demo.png)
 
-In above figure, we can examine that the gradient of the lines at different points in time to check our initial equations are fulfilled. For example, we can examine the point $t = 3\pi/2 \approx 4.71$. At this point:
+In above figure, we can examine that the gradient of the lines at different points in time to check our initial equations are fulfilled. For example, we can examine the point $t = 3\pi/2 \approx 4.71$:
 
 $$
-\frac{\text{d}y}{\text{d}t} &= 0 = -x \\
-\frac{\text{d}x}{\text{d}t} &= 1 = y
+\left. \frac{\text{d}y}{\text{d}t} \right|_{t=3\pi/2} &= 0 = -x \\
+\left. \frac{\text{d}x}{\text{d}t} \right|_{t=3\pi/2} &= 1 = y
 $$
 
 This helps to verify that our solution satisfies the original ODEs at this specific point in time.

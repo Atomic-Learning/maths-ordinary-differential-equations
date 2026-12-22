@@ -12,8 +12,8 @@
     "duration": 5,
     "prerequisites": [
         "maths-differentiation",
-        "maths-logarithms",
-        "maths-e"
+        "maths-trigonometry-sine-cosine",
+        "maths-evaluation-notation"
     ],
     "related": [
     ]
